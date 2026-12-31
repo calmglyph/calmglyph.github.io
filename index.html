@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CalmGlyph — Digital Wellness</title>
+<meta name="description" content="A quiet dispatch on protecting your attention. CalmGlyph is digital wellness, made calm.">
+<meta name="theme-color" content="#13201B">
+<link rel="canonical" href="https://calmglyph.com/">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CalmGlyph">
+<meta property="og:title" content="CalmGlyph — Protect your attention.">
+<meta property="og:description" content="A quiet dispatch on protecting your attention. CalmGlyph is digital wellness, made calm.">
+<meta property="og:url" content="https://calmglyph.com/">
+<meta property="og:image" content="https://calmglyph.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CalmGlyph — Protect your attention.">
+<meta name="twitter:description" content="A quiet dispatch on protecting your attention. CalmGlyph is digital wellness, made calm.">
+<meta name="twitter:image" content="https://calmglyph.com/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bone: #F1ECE1;
+    --ink: #1C1B17;
+    --sage: #7C8B6F;
+    --muted: #4A4A42;
+    --forest: #13201B;
+    --cream: #ECE4D2;
+    --brass: #B08D57;
+    --stone: #A9B0A2;
+    --didone: 'Bodoni Moda', 'Modern No. 20', Georgia, serif;
+    --garamond: 'EB Garamond', 'Baskerville Old Face', Georgia, serif;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bone); color: var(--ink); font-family: var(--garamond); -webkit-font-smoothing: antialiased; }
+
+  .grain::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.05;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* ---------- HERO (Nocturne) ---------- */
+  .hero {
+    position: relative; min-height: 100svh; background: var(--forest);
+    background: radial-gradient(ellipse 80% 60% at 50% 40%, #1B2E26 0%, #13201B 60%, #0E1712 100%);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: clamp(48px, 8vw, 96px);
+  }
+  .hero-frame { position: absolute; inset: clamp(20px, 4vw, 54px); border: 1px solid var(--brass); opacity: 0.5; }
+  .kicker {
+    font-family: var(--garamond); text-transform: uppercase; color: var(--brass);
+    letter-spacing: 0.55em; font-size: clamp(12px, 2.4vw, 16px); margin-bottom: clamp(32px, 6vw, 56px);
+    padding-left: 0.55em;
+  }
+  .hero h1 {
+    font-family: var(--didone); font-weight: 400; color: var(--cream);
+    font-size: clamp(48px, 12vw, 128px); line-height: 1.02; letter-spacing: -0.01em;
+  }
+  .hero h1 .dot { color: var(--brass); }
+  .hero .lede {
+    font-family: var(--garamond); font-style: italic; color: var(--stone);
+    font-size: clamp(18px, 3.6vw, 34px); line-height: 1.45; margin-top: clamp(28px, 5vw, 48px);
+    max-width: 620px;
+  }
+  .scroll-cue {
+    position: absolute; bottom: clamp(28px, 5vw, 48px); left: 0; right: 0;
+    font-family: var(--garamond); text-transform: uppercase; letter-spacing: 0.4em;
+    color: var(--stone); font-size: 13px; opacity: 0.8;
+  }
+
+  /* ---------- MANIFESTO (Bone) ---------- */
+  section { position: relative; }
+  .manifesto {
+    padding: clamp(88px, 16vw, 200px) clamp(28px, 8vw, 120px);
+    max-width: 1000px; margin: 0 auto;
+  }
+  .eyebrow {
+    font-family: var(--garamond); text-transform: uppercase; letter-spacing: 0.45em;
+    color: var(--sage); font-size: clamp(12px, 2.2vw, 15px); margin-bottom: clamp(28px, 5vw, 44px);
+  }
+  .rule { width: 84px; height: 1px; background: #9A9075; margin-bottom: clamp(28px, 5vw, 44px); }
+  .manifesto p {
+    font-family: var(--didone); font-weight: 400; color: var(--ink);
+    font-size: clamp(28px, 5.2vw, 56px); line-height: 1.22; letter-spacing: -0.01em;
+  }
+  .manifesto p + p { margin-top: clamp(28px, 5vw, 48px); }
+  .manifesto .small {
+    font-family: var(--garamond); font-style: italic; font-size: clamp(19px, 3vw, 26px);
+    line-height: 1.5; color: var(--muted); margin-top: clamp(36px, 6vw, 60px); max-width: 640px;
+  }
+
+  /* ---------- TRIPTYCH ---------- */
+  .triptych {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: #D8D2C4;
+    border-top: 1px solid #D8D2C4; border-bottom: 1px solid #D8D2C4;
+  }
+  .triptych .cell { background: var(--bone); padding: clamp(44px, 7vw, 84px) clamp(24px, 4vw, 56px); text-align: center; }
+  .triptych .n { font-family: var(--didone); color: var(--brass); font-size: clamp(20px, 3vw, 26px); letter-spacing: 0.2em; }
+  .triptych h3 { font-family: var(--didone); font-weight: 400; color: var(--ink); font-size: clamp(24px, 4vw, 38px); line-height: 1.1; margin: clamp(18px, 3vw, 28px) 0 clamp(12px, 2vw, 18px); }
+  .triptych p { font-family: var(--garamond); font-style: italic; color: var(--muted); font-size: clamp(16px, 2.4vw, 20px); line-height: 1.45; }
+  @media (max-width: 720px) { .triptych { grid-template-columns: 1fr; } }
+
+  /* ---------- THE LETTER (capture) ---------- */
+  .letter {
+    background: var(--forest);
+    background: radial-gradient(ellipse 80% 80% at 50% 30%, #1B2E26 0%, #13201B 65%, #0E1712 100%);
+    padding: clamp(88px, 16vw, 200px) clamp(28px, 8vw, 120px); text-align: center;
+  }
+  .letter .eyebrow { color: var(--brass); }
+  .letter h2 { font-family: var(--didone); font-weight: 400; color: var(--cream); font-size: clamp(34px, 7vw, 72px); line-height: 1.08; }
+  .letter .sub { font-family: var(--garamond); font-style: italic; color: var(--stone); font-size: clamp(18px, 3vw, 26px); line-height: 1.5; margin: clamp(22px, 4vw, 36px) auto 0; max-width: 560px; }
+  form { margin: clamp(40px, 7vw, 64px) auto 0; max-width: 520px; display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+  input[type="email"] {
+    flex: 1 1 260px; background: transparent; border: 1px solid rgba(176,141,87,0.5);
+    color: var(--cream); font-family: var(--garamond); font-size: clamp(16px, 2.4vw, 20px);
+    padding: 18px 22px; outline: none;
+  }
+  input[type="email"]::placeholder { color: rgba(169,176,162,0.7); font-style: italic; }
+  input[type="email"]:focus { border-color: var(--brass); }
+  button {
+    background: var(--brass); color: var(--forest); border: none; cursor: pointer;
+    font-family: var(--garamond); text-transform: uppercase; letter-spacing: 0.2em;
+    font-size: clamp(14px, 2.2vw, 17px); padding: 18px 34px; transition: opacity 0.2s;
+  }
+  button:hover { opacity: 0.85; }
+  .form-note { font-family: var(--garamond); color: var(--stone); font-size: 14px; margin-top: 22px; font-style: italic; }
+  .form-status { font-family: var(--garamond); color: var(--cream); font-size: clamp(17px, 2.6vw, 21px); margin-top: 28px; min-height: 1.4em; }
+
+  /* ---------- FOOTER ---------- */
+  footer { background: var(--bone); padding: clamp(48px, 8vw, 80px) clamp(28px, 8vw, 120px); text-align: center; }
+  .wordmark { font-family: var(--didone); text-transform: uppercase; letter-spacing: 0.35em; color: var(--ink); font-size: clamp(20px, 3vw, 26px); }
+  .footlinks { margin-top: 22px; font-family: var(--garamond); }
+  .footlinks a { color: var(--sage); text-decoration: none; letter-spacing: 0.15em; text-transform: uppercase; font-size: 14px; border-bottom: 1px solid transparent; transition: border-color 0.2s; }
+  .footlinks a:hover { border-color: var(--sage); }
+  .copyright { margin-top: 26px; font-family: var(--garamond); color: #B4A98F; font-size: 13px; letter-spacing: 0.1em; }
+</style>
+</head>
+<body>
+
+  <header class="hero grain">
+    <div class="hero-frame"></div>
+    <div class="kicker">Digital Wellness</div>
+    <h1>Protect your<br>attention<span class="dot">.</span></h1>
+    <p class="lede">The most valuable thing you own is where you choose to look.</p>
+    <div class="scroll-cue">Scroll</div>
+  </header>
+
+  <section class="manifesto grain">
+    <div class="eyebrow">The Idea</div>
+    <div class="rule"></div>
+    <p>The feed was built to be endless. Your attention was not.</p>
+    <p>CalmGlyph is a quieter signal — a small, deliberate practice of noticing where your mind goes, and gently choosing again.</p>
+    <p class="small">No fear. No hacks. No noise. Just a calm, honest look at living well beside the screen — one idea at a time.</p>
+  </section>
+
+  <section class="triptych">
+    <div class="cell grain">
+      <div class="n">I.</div>
+      <h3>Notice</h3>
+      <p>Awareness before willpower. See the reach before it happens.</p>
+    </div>
+    <div class="cell grain">
+      <div class="n">II.</div>
+      <h3>Choose</h3>
+      <p>Boredom is not an emergency. Let the quiet gap simply sit.</p>
+    </div>
+    <div class="cell grain">
+      <div class="n">III.</div>
+      <h3>Return</h3>
+      <p>Come back to yourself. Spend your focus on purpose.</p>
+    </div>
+  </section>
+
+  <section class="letter grain" id="letter">
+    <div class="eyebrow">The CalmGlyph Letter</div>
+    <h2>A quiet dispatch,<br>occasionally.</h2>
+    <p class="sub">One considered note on protecting your attention — sent rarely, never noisy. Unsubscribe in a tap.</p>
+    <form id="signup" novalidate>
+      <input type="email" name="email" placeholder="your@email.com" aria-label="Email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+    <div class="form-status" id="status" role="status" aria-live="polite"></div>
+    <p class="form-note">A letter, not a funnel. We read the research so you don't have to.</p>
+  </section>
+
+  <footer class="grain">
+    <div class="wordmark">Calmglyph</div>
+    <div class="footlinks">
+      <a href="https://instagram.com/calmglyph" target="_blank" rel="noopener">@calmglyph</a>
+    </div>
+    <div class="copyright">© 2026 CalmGlyph · calmglyph.com</div>
+  </footer>
+
+  <script>
+    // Set FORM_ENDPOINT to your provider endpoint (Formspree / ConvertKit / Beehiiv)
+    // before launch. When empty, the form validates + stores locally for testing only.
+    var FORM_ENDPOINT = '';
+    (function () {
+      var form = document.getElementById('signup');
+      var status = document.getElementById('status');
+      function saveLocal(email) {
+        try {
+          var key = 'calmglyph_letter_subscribers';
+          var list = JSON.parse(localStorage.getItem(key) || '[]');
+          if (!list.some(function (x) { return x.email === email; })) {
+            list.push({ email: email, joinedAt: new Date().toISOString() });
+          }
+          localStorage.setItem(key, JSON.stringify(list));
+        } catch (_) {}
+      }
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var email = form.email.value.trim();
+        var valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        if (!valid) { status.textContent = 'Please enter a valid email.'; return; }
+        if (FORM_ENDPOINT) {
+          status.textContent = 'Subscribing…';
+          var data = new FormData();
+          data.append('email', email);
+          data.append('format', 'json');
+          fetch(FORM_ENDPOINT, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
+            .then(function (res) {
+              if (!res.ok) throw new Error('HTTP ' + res.status);
+              status.textContent = 'You’re on the list. Welcome to the quiet.';
+              form.reset();
+            })
+            .catch(function () {
+              status.textContent = 'Something went wrong. Please try again.';
+            });
+        } else {
+          saveLocal(email);
+          status.textContent = 'You’re on the list. Welcome to the quiet.';
+          form.reset();
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>
+
