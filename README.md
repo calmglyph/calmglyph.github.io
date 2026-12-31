@@ -1,8 +1,8 @@
 # calmglyph.com — signature brand home
 
-**STATUS: domain owned (`calmglyph.com`) & `@calmglyph` handles secured; site built & verified locally, NOT yet deployed.** Single self-contained `index.html` + `CNAME`.
+**STATUS: LIVE at `http://calmglyph.com/` (GitHub Pages: `calmglyph/calmglyph.github.io`, deployed 2026-12-31). HTTPS certificate is still being provisioned by GitHub Pages — check `https://calmglyph.com/` and enable Enforce HTTPS once ready.** Single self-contained `index.html` + `CNAME`.
 
-> Note: `calmglyph.com` currently serves a GoDaddy Website Builder placeholder until this folder is deployed. See `../LAUNCH-CHECKLIST.md`.
+> The site was migrated off the GoDaddy Website Builder placeholder; GoDaddy DNS now points `A @` at GitHub Pages and `CNAME www` to `calmglyph.github.io`. Zoho mail records were preserved. See `../LAUNCH-CHECKLIST.md`.
 
 ## What this is
 
