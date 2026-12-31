@@ -220,16 +220,16 @@
         if (!valid) { status.textContent = 'Please enter a valid email.'; return; }
         if (FORM_ENDPOINT) {
           status.textContent = 'Subscribing…';
-          var payload = {
-            access_key: FORM_ACCESS_KEY,
-            subject: 'New CalmGlyph Letter subscriber',
-            from_name: 'CalmGlyph Letter',
-            email: email
-          };
+          var data = new FormData();
+          data.append('access_key', FORM_ACCESS_KEY);
+          data.append('subject', 'New CalmGlyph Letter subscriber');
+          data.append('from_name', 'CalmGlyph Letter');
+          data.append('email', email);
+          // multipart/form-data keeps this a CORS "simple request" (no preflight)
           fetch(FORM_ENDPOINT, {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-            body: JSON.stringify(payload)
+            headers: { Accept: 'application/json' },
+            body: data
           })
             .then(function (res) {
               return res.json().catch(function () { return {}; }).then(function (data) {
