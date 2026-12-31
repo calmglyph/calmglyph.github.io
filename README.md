@@ -29,17 +29,18 @@ Web fonts stand in for the render-pipeline's system fonts, same high-contrast Di
 
 If you change one, change the other so the site and the generated graphics stay visually one brand.
 
-## Email form — wire the backend before launch
+## Email form — LIVE via Web3Forms
 
-The signup validates, confirms in-UI, and stores a local `localStorage` backup (`calmglyph_letter_subscribers`) for local testing, but does not yet post to an external mailing list.
-
-To go live, open `index.html` and set the `FORM_ENDPOINT` constant in the script block:
+The signup is wired to **Web3Forms** in `index.html`:
 
 ```js
-var FORM_ENDPOINT = 'https://formspree.io/f/XXXX'; // or ConvertKit / Beehiiv endpoint
+var FORM_ENDPOINT = 'https://api.web3forms.com/submit';
+var FORM_ACCESS_KEY = '6221eb5c-29dc-4b57-b535-790cb7597ec6'; // client-side public key
 ```
 
-When `FORM_ENDPOINT` is set, the form POSTs `FormData` with `email` + `format: 'json'` (Formspree-compatible) and only shows the success message on a successful response. Then test a real submission end to end and delete the local-only fallback if you don't want local copies kept.
+It POSTs JSON (`access_key`, `subject`, `from_name`, `email`) and only shows the success message when Web3Forms returns `success: true`. Submissions are emailed to the Web3Forms account owner (`calmglyph@gmail.com`). Verified live on 2026-12-31 (response `{"success":true}`, input cleared, no JS errors).
+
+To switch providers, set `FORM_ENDPOINT` to another endpoint and adjust the payload in the script. If `FORM_ENDPOINT` is empty, the form falls back to local-only `localStorage` storage (`calmglyph_letter_subscribers`) for testing — that does NOT reach you.
 
 ## Deploying (static, zero build)
 
