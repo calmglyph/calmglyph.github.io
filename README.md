@@ -35,10 +35,10 @@ The signup is wired to **Web3Forms** in `index.html`:
 
 ```js
 var FORM_ENDPOINT = 'https://api.web3forms.com/submit';
-var FORM_ACCESS_KEY = '6221eb5c-29dc-4b57-b535-790cb7597ec6'; // client-side public key
+var FORM_ACCESS_KEY = '0a1e7873-dd31-4392-bf02-a595c6f9d0c4'; // client-side public key
 ```
 
-It POSTs JSON (`access_key`, `subject`, `from_name`, `email`) and only shows the success message when Web3Forms returns `success: true`. Submissions are emailed to the Web3Forms account owner (`calmglyph@gmail.com`). Verified live on 2026-12-31 (response `{"success":true}`, input cleared, no JS errors).
+It POSTs JSON (`access_key`, `subject`, `from_name`, `email`) and only shows the success message when Web3Forms returns `success: true`. Submissions are emailed to **hello@calmglyph.com** (Web3Forms account for Zoho business mail; form "CalmGlyph Letter"). Verified live on 2027-01-01 (response `{"success":true}`, input cleared, no JS errors, Web3Forms dashboard recorded the submission).
 
 To switch providers, set `FORM_ENDPOINT` to another endpoint and adjust the payload in the script. If `FORM_ENDPOINT` is empty, the form falls back to local-only `localStorage` storage (`calmglyph_letter_subscribers`) for testing — that does NOT reach you.
 
